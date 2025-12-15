@@ -1,0 +1,82 @@
+{
+  "map": [
+    {
+      "path": "map.tmx",
+      "enemy_trainers": [
+        { "name": "trainer_1", "x": 24, "y": 29, "classification": "stationary", "facing": "DOWN", "max_tiles": 2, "lose": false,
+         "monsters": [{ "name": "Blastoise", "hp": 100, "level": 30, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+                      { "name": "Dragonite", "hp": 85, "level": 35, "xp": 0, "evolved": false, "alive": true, "effects": [] }] },
+        { "name": "trainer_2", "x": 54, "y": 16, "classification": "stationary", "facing": "UP", "max_tiles": 2, "lose": false,
+         "monsters": [{ "name": "Venusaur",  "hp": 90,  "level": 35, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+                      { "name": "Charizard", "hp": 110, "level": 36, "xp": 0, "evolved": false, "alive": true, "effects": [] }] },
+        { "name": "trainer_3", "x": 31, "y": 31, "classification": "stationary", "facing": "UP", "max_tiles": 2, "lose": false,
+         "monsters": [{ "name": "Pikachu",   "hp": 85,  "level": 30, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+                      { "name": "Gengar",    "hp": 110, "level": 28, "xp": 0, "evolved": true,  "alive": true, "effects": [] }] }
+      ],
+      "shop_keepers": [],
+      "teleport": [
+        { "x": 24, "y": 23, "destination": "gym.tmx" },
+        { "x": 16, "y": 28, "destination": "house.tmx" }
+      ],
+      "player": {
+        "x": 16,
+        "y": 30
+      }
+    },
+    {
+      "path": "gym.tmx",
+      "teleport": [
+        { "x": 11, "y": 14, "destination": "map.tmx" },
+        { "x": 12, "y": 14, "destination": "map.tmx" },
+        { "x": 13, "y": 14, "destination": "map.tmx" }
+      ],
+      "roaming_mobs": [],
+      "enemy_trainers": [],
+      "shop_keepers": [{ "x": 12, "y": 4, "classification": "stationary", "facing": "DOWN", "max_tiles": 2,
+                         "items": [{ "name": "Heal Potion",       "count": 3 },
+                                   { "name": "Strength Potion",   "count": 2 },
+                                   { "name": "Resistance Potion", "count": 2 },
+                                   { "name": "Pokeball",          "count": 5 }] }],
+      "player": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "path": "house.tmx",
+      "teleport": [
+        { "x": 4, "y": 10, "destination": "map.tmx" },
+        { "x": 5, "y": 10, "destination": "map.tmx" }
+      ],
+      "roaming_mobs": [],
+      "enemy_trainers": [],
+      "shop_keepers": [],
+      "player": {
+        "x": 5,
+        "y": 9
+      }
+    }
+  ],
+  "current_map": "map.tmx",
+  "player": {
+    "x": 16,
+    "y": 30
+  },
+  "bag": {
+    "monsters": [
+      { "name": "Pikachu",   "hp": 85,  "level": 25, "xp": 0, "evolved": false, "alive": true, "effects": ["resistance"] },
+      { "name": "Charizard", "hp": 110, "level": 36, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+      { "name": "Blastoise", "hp": 120, "level": 32, "xp": 0, "evolved": false, "alive": true, "effects": ["strength"] },
+      { "name": "Venusaur",  "hp": 90,  "level": 30, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+      { "name": "Gengar",    "hp": 110, "level": 28, "xp": 0, "evolved": false, "alive": true, "effects": [] },
+      { "name": "Dragonite", "hp": 100, "level": 40, "xp": 0, "evolved": true,  "alive": true, "effects": [] }
+    ],
+    "items": [
+      { "name": "Coins",             "count": 3 },
+      { "name": "Pokeball",          "count": 8 },
+      { "name": "Heal Potion",       "count": 5 },
+      { "name": "Strength Potion",   "count": 2 },
+      { "name": "Resistance Potion", "count": 2 }
+    ]
+  }
+}
